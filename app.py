@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 import time
 
 # -- CONFIGURAZIONI E COSTANTI --
-APIFY_TOKEN = "apify_api_zaLxhp3SGwvbD2KjOXf28cdXcxoZrq3DmAZo"
+APIFY_TOKEN = st.secrets["APIFY_TOKEN"]
 ACTOR_ID = "nwua9Gu5YrADL7ZDj"
 TIMEOUT = 10
 MAX_THREADS = 10
